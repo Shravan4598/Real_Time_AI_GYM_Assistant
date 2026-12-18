@@ -188,6 +188,7 @@ flowchart TD
 ## 📁 Project Folder Structure
 
 ```
+Real_Time_AI_GYM_Assistant
 ├── core/
 │   ├── __init__.py
 │   └── base_exercise.py
