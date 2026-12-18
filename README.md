@@ -188,41 +188,52 @@ flowchart TD
 ## 📁 Project Folder Structure
 
 ```
-AI-Gym-Trainer/
-├── LandingPage/                      # Static landing page
-│   ├── fonts/Averta.woff2
-│   ├── IMGs_add_your_own/
-│   ├── videos_add_your_own/
-│   ├── index.html
+├── core/
+│   ├── __init__.py
+│   └── base_exercise.py
+├── detectors/
+│   ├── __init__.py
+│   ├── biceps_curl.py
+│   ├── lunges.py
+│   ├── pushup.py
+│   ├── shoulder_press.py
+│   └── squat.py
+├── ml_models/
+│   ├── __init__.py
+│   └── pose_landmarker_full.task
+├── pages/
+│   └── __init__.py
+├── services/
+│   ├── auth/
+│   │   └── login_wall.py
+│   ├── coaching/
+│   │   ├── llm.py
+│   │   ├── tts.py
+│   │   └── voice_pipeline.py
+│   ├── config/
+│   │   └── workout_config.py
+│   ├── persistence/
+│   │   └── exercise_repository.py
+│   ├── state/
+│   │   └── session_defaults.py
+│   ├── tracking/
+│   │   └── metrics.py
+│   ├── ui/
+│   │   └── style_loader.py
+│   ├── vision/
+│   │   ├── __init__.py
+│   │   └── exercise_video_processor.py
+│   └── __init__.py
+├── static/
+│   ├── AdobeClean.otf
 │   └── style.css
-├── Main_App/                         # Streamlit application
-│   ├── core/
-│   │   └── base_exercise.py          # Shared base for exercise detectors
-│   ├── detectors/
-│   │   ├── biceps_curl.py
-│   │   ├── lunges.py
-│   │   ├── pushup.py
-│   │   ├── shoulder_press.py
-│   │   └── squat.py
-│   ├── ml_models/
-│   │   └── pose_landmarker_full.task # MediaPipe pose model
-│   ├── pages/
-│   ├── services/
-│   │   ├── auth/login_wall.py
-│   │   ├── coaching/                 # llm.py, tts.py, voice_pipeline.py
-│   │   ├── config/workout_config.py
-│   │   ├── persistence/exercise_repository.py
-│   │   ├── state/session_defaults.py
-│   │   ├── tracking/metrics.py
-│   │   ├── ui/style_loader.py
-│   │   └── vision/exercise_video_processor.py
-│   ├── static/                       # style.css, AdobeClean.otf
-│   ├── data.db                       # SQLite database
-│   ├── main.py                       # Application entry point
-│   ├── packages.txt                  # System-level packages
-│   └── requirements.txt              # Python dependencies
 ├── .gitignore
-└── README.md
+├── data.db
+├── main.py
+├── packages.txt
+├── README.md
+└── requirements.txt
+
 ```
 
 ---
