@@ -250,8 +250,8 @@ Real_Time_AI_GYM_Assistant
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/Shravan4598/Real_Time_AI_GYM_Assistant
-cd AI-Gym-Trainer
+git clone https://github.com/Shravan4598/Real_Time_AI_GYM_Assistant.git
+cd Real_Time_AI_GYM_Assistant
 ```
 
 ### 2. Create a virtual environment
