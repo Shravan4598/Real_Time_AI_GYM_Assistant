@@ -46,18 +46,18 @@ The application combines three ideas:
 
 | Feature | Implemented in |
 |---|---|
-| Video processing / frame pipeline | `Main_App/services/vision/exercise_video_processor.py` |
-| Shared exercise logic | `Main_App/core/base_exercise.py` |
-| Squat / Push-up / Bicep curl / Lunge / Shoulder press | `Main_App/detectors/` |
-| Pose model | `Main_App/ml_models/pose_landmarker_full.task` |
-| Metrics and goal progress | `Main_App/services/tracking/metrics.py` |
-| Database operations | `Main_App/services/persistence/exercise_repository.py` |
-| Authentication | `Main_App/services/auth/login_wall.py` |
-| LLM coaching | `Main_App/services/coaching/llm.py` |
-| Text-to-speech | `Main_App/services/coaching/tts.py` |
-| Voice orchestration | `Main_App/services/coaching/voice_pipeline.py` |
-| Workout configuration | `Main_App/services/config/workout_config.py` |
-| Session state defaults | `Main_App/services/state/session_defaults.py` |
+| Video processing / frame pipeline | `services/vision/exercise_video_processor.py` |
+| Shared exercise logic | `core/base_exercise.py` |
+| Squat / Push-up / Bicep curl / Lunge / Shoulder press | `detectors/` |
+| Pose model | `ml_models/pose_landmarker_full.task` |
+| Metrics and goal progress | `services/tracking/metrics.py` |
+| Database operations | `services/persistence/exercise_repository.py` |
+| Authentication | `services/auth/login_wall.py` |
+| LLM coaching | `services/coaching/llm.py` |
+| Text-to-speech | `services/coaching/tts.py` |
+| Voice orchestration | `services/coaching/voice_pipeline.py` |
+| Workout configuration | `services/config/workout_config.py` |
+| Session state defaults | `services/state/session_defaults.py` |
 
 ---
 
@@ -250,8 +250,8 @@ Real_Time_AI_GYM_Assistant
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/Shravan4598/AI-Gym-Trainer.git
-cd AI-Gym-Trainer/Main_App
+git clone https://github.com/Shravan4598/Real_Time_AI_GYM_Assistant
+cd AI-Gym-Trainer
 ```
 
 ### 2. Create a virtual environment
@@ -284,7 +284,7 @@ pip install -r requirements.txt
 
 The coaching feature calls an LLM API, so it needs an API key. **Never commit real keys to GitHub.**
 
-Check `Main_App/services/coaching/llm.py` for the exact variable name and provider the app reads, then provide it using one of these methods.
+Check `services/coaching/llm.py` for the exact variable name and provider the app reads, then provide it using one of these methods.
 
 **Option A – environment variable**
 
@@ -296,7 +296,7 @@ export YOUR_LLM_API_KEY="your-api-key-here"
 $env:YOUR_LLM_API_KEY="your-api-key-here"
 ```
 
-**Option B – Streamlit secrets** (`Main_App/.streamlit/secrets.toml`)
+**Option B – Streamlit secrets** (`.streamlit/secrets.toml`)
 
 ```toml
 YOUR_LLM_API_KEY = "your-api-key-here"
@@ -306,7 +306,6 @@ Replace `YOUR_LLM_API_KEY` with the actual name used in the code. Make sure `.en
 
 ## ▶️ How to Run the Application
 
-From inside `Main_App/`:
 
 ```bash
 streamlit run main.py
@@ -314,7 +313,6 @@ streamlit run main.py
 
 Then open the URL shown in the terminal (usually `http://localhost:8501`) and allow camera access.
 
-To preview the landing page, open `LandingPage/index.html` in your browser.
 
 ---
 
